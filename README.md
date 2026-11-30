@@ -62,6 +62,9 @@ needs no change after a deploy.
 
 ## Structure
 
+For how the site should look (tokens, banned patterns, review loop), see
+[STYLE.md](STYLE.md). Read it before any visual change.
+
 The layout separates the three kinds of files so the build flow is obvious:
 
 ```text
