@@ -129,6 +129,12 @@ const DOC_PAGES = DOCS.filter((d) => d.content);
 // Optional here (they win over the post's front matter): description, imageAlt.
 const POSTS = [
   {
+    content: 'publish-from-your-browser.md',
+    template: 'post-template.html',
+    output: 'publish-from-your-browser.html',
+    summary: 'Put a file, a note or a whole website on Swarm from a page inside Freedom, after one xDAI payment for storage.',
+  },
+  {
     content: 'onion-sites-in-freedom.md',
     template: 'post-template.html',
     output: 'onion-sites-in-freedom.html',
