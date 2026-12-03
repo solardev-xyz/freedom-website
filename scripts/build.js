@@ -129,6 +129,24 @@ const DOC_PAGES = DOCS.filter((d) => d.content);
 // Optional here (they win over the post's front matter): description, imageAlt.
 const POSTS = [
   {
+    content: 'publish-from-your-browser.md',
+    template: 'post-template.html',
+    output: 'publish-from-your-browser.html',
+    summary: 'Put a file, a note or a whole website on Swarm from a page inside Freedom, after one xDAI payment for storage.',
+  },
+  {
+    content: 'onion-sites-in-freedom.md',
+    template: 'post-template.html',
+    output: 'onion-sites-in-freedom.html',
+    summary: 'Freedom opens .onion sites through its built-in Tor client, while every other site keeps connecting directly.',
+  },
+  {
+    content: 'keys-off-the-computer.md',
+    template: 'post-template.html',
+    output: 'keys-off-the-computer.html',
+    summary: 'Freedom signs with a Ledger over USB or with the wallet on your phone, and the key never enters the browser.',
+  },
+  {
     content: 'apps-that-live-in-a-contract.md',
     template: 'post-template.html',
     output: 'apps-that-live-in-a-contract.html',
