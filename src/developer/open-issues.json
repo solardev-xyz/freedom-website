@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "repo": "solardev-xyz/freedom-browser",
   "areas": [
     {
@@ -35,7 +35,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "Today every user needs their own postage batch before their first write. Asks that publishChunk, writeSingleOwnerChunk and writeFeedEntry accept an optional stamp a sponsor signed.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -50,7 +50,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "Feed owners are app-scoped per origin, so the same person is a different member in every community. Asks for a freedom-manifest.json field, with its own consent wording, that lets a site use the wallet identity for feeds (with #949 in mind).",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -65,7 +65,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "Uploads in freedom://publish jump from 0% to 100% with no progress in between. This worked with Bee and stopped after the switch to Ant.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -80,7 +80,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "The Radicle mirror of the source was about four months (2714 commits) behind GitHub main on 2026-11-05. Suggests a CI job that pushes on every main push and tag.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -95,7 +95,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "Request for full web3:// support. A maintainer has since extended it into a plan for the ERC-6860 family; Freedom currently resolves web3:// through ERC-8244 html().",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -110,7 +110,7 @@
       "difficulty": null,
       "committed": false,
       "summary": "Asks Freedom to open pubky:// addresses the way it opens ipfs:// and bzz://, with a main-process handler that resolves the key's homeserver and serves public files under /pub/ (GET and HEAD only).",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [
         {
           "number": 1098,
@@ -131,7 +131,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "The node decrypts PSS messages with one key shared by every site, so any site with the messaging grant that subscribes to a topic receives all messages on it, including those meant for another site. The issue records the limitation and points to per-site PSS keys, or end-to-end encryption in apps, as directions.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -148,7 +148,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "window.swarm takes each upload as one in-memory value, so a site cannot publish a video, archive or dataset (10 MiB for publishData, 50 MiB for publishFiles). The issue proposes accepting a File or Blob, an optional Freedom file picker, a per-site upload budget, an early stamp check, progress and cancel, and a capability flag.",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "number": 1309,
@@ -163,7 +163,7 @@
       "difficulty": null,
       "committed": false,
       "summary": "The Aqua Protocol team (inblock.io) offers to contribute a freedom://identity page where users sign claims about themselves, with a new window.ethereum method aqua_requestDisclosure for field-by-field disclosure. They ask first whether it is in scope, and about a vendored WASM build, a remote identity service and a Settings entry.",
-      "last_checked": "2026-12-02"
+      "last_checked": "2026-12-03"
     },
     {
       "number": 1328,
@@ -176,7 +176,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "The indexDocument (and contentType) goes to the node as an HTTP header value unchanged. A character above U+00FF fails the publish before any upload, and one between U+0080 and U+00FF goes out as a Latin-1 byte while the path in the tar is UTF-8. The issue suggests refusing a non-ASCII indexDocument with a clear error, or percent-encoding it if Bee decodes the header.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -191,7 +191,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "The embedded Radicle node dials private and reserved addresses (such as RFC1918 and 100.64.0.0/10) that remote peers advertise, which looks like a network scan on hosted servers and triggers abuse reports. The issue proposes not dialling private or reserved addresses learned from peers, while keeping LAN peers and user-configured addresses.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     },
@@ -206,7 +206,7 @@
       "difficulty": null,
       "committed": null,
       "summary": "On a remote Swarm node, Chromium can resend a write below the Ant guard when the node closes a reused keep-alive connection, so a message sent with pss_send can be delivered twice and uploads repeat node work and postage use. A streamed (chunked) upload on such a connection fails with net::ERR_FAILED and crashes the network service. Today this is not reachable in packaged builds, because the core backend is off there. The issue proposes sending every remote write once on a fresh proxied connection, either through a dedicated session or through undici.",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "prs": [],
       "status": "needs-fix"
     }
