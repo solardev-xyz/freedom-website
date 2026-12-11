@@ -41,6 +41,7 @@ A denser map of only the developer docs lives at [developer/llms.txt](developer/
 - [Home](./): Product overview and download
 - [News](news.html): Release posts and announcements
 - [Download](./#download): Installers for macOS, Windows and Linux
+- [Freedom for iPhone (TestFlight beta)](https://testflight.apple.com/join/yeXZSZbZ): Public beta of Freedom for iPhone, installed through Apple TestFlight
 - [Privacy](privacy.html): Privacy policy
 
 ## Optional
