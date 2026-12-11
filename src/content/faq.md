@@ -32,7 +32,7 @@ Not today. Freedom has no token, no rewards and no ads, and you don't need anyth
 
 ## Is there a mobile app?
 
-Not yet, but soon. Freedom for Android and iOS is nearly ready and going through app store review. You can follow along on GitHub: [Android](https://github.com/solardev-xyz/freedom-browser-android) and [iOS](https://github.com/solardev-xyz/freedom-browser-ios). Until the apps are out, Freedom is available for macOS, Windows and Linux.
+Yes, for iPhone. Freedom for iPhone is available as a public beta through Apple TestFlight: [join the TestFlight beta](https://testflight.apple.com/join/yeXZSZbZ). Freedom for Android is still in development. You can follow along on GitHub: [Android](https://github.com/solardev-xyz/freedom-browser-android) and [iOS](https://github.com/solardev-xyz/freedom-browser-ios). Freedom is also available for macOS, Windows and Linux.
 
 ## How does Freedom handle the RAM, CPU and bandwidth cost of running P2P nodes?
 

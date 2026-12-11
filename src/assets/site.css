@@ -655,3 +655,21 @@ pre.build-code code {
   #download .verify-cmds span { flex-basis: 100%; }
   #download .copyhash { display: inline-block; margin: 8px 0 0; }
 }
+
+/* iPhone row: full width under the desktop platforms, above the verify panel */
+#download .plat.ios {
+  grid-column: 1 / -1;
+  border-left: 0 !important;
+  border-top: 1px solid #3a3a3a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  text-align: left;
+  padding: 18px 24px;
+}
+#download .plat.ios .get { margin-top: 0; }
+@media (max-width: 860px) {
+  #download .plat.ios { flex-direction: column; align-items: flex-start; }
+  #download .plat.ios .get { margin-top: 4px; }
+}
