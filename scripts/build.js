@@ -129,6 +129,12 @@ const DOC_PAGES = DOCS.filter((d) => d.content);
 // Optional here (they win over the post's front matter): description, imageAlt.
 const POSTS = [
   {
+    content: 'git-without-a-host.md',
+    template: 'post-template.html',
+    output: 'git-without-a-host.html',
+    summary: 'Freedom runs a Radicle node, so a rad:// address opens a Git repository from your own node, and a GitHub repository can be brought over in one click.',
+  },
+  {
     content: 'publish-from-your-browser.md',
     template: 'post-template.html',
     output: 'publish-from-your-browser.html',
