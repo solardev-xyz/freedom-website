@@ -135,6 +135,12 @@ const POSTS = [
     summary: 'Freedom for iPhone is out as a public beta on Apple TestFlight, with Swarm and IPFS nodes, .eth names and a wallet on the phone.',
   },
   {
+    content: 'git-without-a-host.md',
+    template: 'post-template.html',
+    output: 'git-without-a-host.html',
+    summary: 'Freedom runs a Radicle node, so a rad:// address opens a Git repository from your own node, and a GitHub repository can be brought over in one click.',
+  },
+  {
     content: 'publish-from-your-browser.md',
     template: 'post-template.html',
     output: 'publish-from-your-browser.html',
@@ -495,6 +501,7 @@ const organization = () => ({
     'https://github.com/solardev-xyz/freedom-browser',
     'https://radicle.network/nodes/iris.radicle.network/rad%3Az3QXuMvMmSeEX3ZgoUidZC1v5MkKE',
     'https://bsky.app/profile/freedombrowser.bsky.social',
+    'https://x.com/freedom_browser',
     'https://t.me/freedom_browser',
   ],
 });
