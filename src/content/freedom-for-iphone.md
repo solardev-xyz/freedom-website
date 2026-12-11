@@ -1,6 +1,6 @@
 ---
 title: Freedom for iPhone: public beta on TestFlight
-description: Freedom for iPhone and iPad is out as a public beta on Apple TestFlight. It opens everyday websites and sites on Swarm and IPFS from one address bar, resolves .eth names, and carries a built-in wallet.
+description: Freedom for iPhone is out as a public beta on Apple TestFlight. It opens everyday websites and sites on Swarm and IPFS from one address bar, resolves .eth names, and carries a built-in wallet.
 ---
 
 # Freedom for iPhone: public beta on TestFlight
@@ -9,11 +9,11 @@ description: Freedom for iPhone and iPad is out as a public beta on Apple TestFl
 
 Freedom for iPhone is out as a public beta on Apple TestFlight. Anyone can install it from the public link, with no invitation by email: [join the TestFlight beta](https://testflight.apple.com/join/yeXZSZbZ).
 
-Like Freedom on the desktop, the iPhone app is a browser for the regular web and the decentralized web in one. The TestFlight page puts it this way: "Browse everyday websites and open sites hosted on IPFS and Swarm from the same address bar. Try a .eth name, open a second tab, or bookmark a page to revisit later." It is built for iPhone and iPad.
+Like Freedom on the desktop, the iPhone app is a browser for the regular web and the decentralized web in one. The TestFlight page puts it this way: "Browse everyday websites and open sites hosted on IPFS and Swarm from the same address bar. Try a .eth name, open a second tab, or bookmark a page to revisit later."
 
 ## How to get it
 
-1. Install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store on your iPhone or iPad.
+1. Install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store on your iPhone.
 2. Open [the TestFlight link](https://testflight.apple.com/join/yeXZSZbZ) on that device and tap **Install**.
 
 TestFlight tells you when a new build is out. Each build can be used for up to 90 days after it was uploaded, so keep it updated.
@@ -40,7 +40,7 @@ The app also runs a Radicle node and opens apps stored in smart contracts at `we
 
 ## A beta
 
-This is a beta, so expect rough edges, and please tell us when you hit one. Freedom for [Android](https://github.com/solardev-xyz/freedom-browser-android) is still in development.
+This is a beta, so expect rough edges, and please tell us when you hit one.
 
 ## Feedback
 

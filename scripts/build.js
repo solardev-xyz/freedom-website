@@ -132,7 +132,7 @@ const POSTS = [
     content: 'freedom-for-iphone.md',
     template: 'post-template.html',
     output: 'freedom-for-iphone.html',
-    summary: 'Freedom for iPhone and iPad is out as a public beta on Apple TestFlight, with Swarm and IPFS nodes, .eth names and a wallet on the phone.',
+    summary: 'Freedom for iPhone is out as a public beta on Apple TestFlight, with Swarm and IPFS nodes, .eth names and a wallet on the phone.',
   },
   {
     content: 'publish-from-your-browser.md',
