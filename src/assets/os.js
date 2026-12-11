@@ -1,8 +1,12 @@
 // Detect the visitor's OS, point the hero button at the right file and highlight its card.
 (function () {
   const ua = (navigator.userAgentData?.platform || navigator.platform + ' ' + navigator.userAgent).toLowerCase();
-  const ios = /iphone|ipad|ipod|ios/.test(ua) || (ua.includes('mac') && navigator.maxTouchPoints > 1);
-  const os = ios ? 'ios'
+  // iPad is not supported yet: neutral, even when iPadOS Safari reports itself as a Mac (touch points give it away).
+  const full = (navigator.platform + ' ' + navigator.userAgent).toLowerCase();
+  const ipad = /ipad/.test(full) || (/macintosh/.test(full) && navigator.maxTouchPoints > 1);
+  const ios = !ipad && /iphone|ipod|ios/.test(ua);
+  const os = ipad ? null
+    : ios ? 'ios'
     : /android/.test(ua) ? null
     : ua.includes('mac') ? 'mac'
     : ua.includes('win') ? 'win'
