@@ -129,6 +129,12 @@ const DOC_PAGES = DOCS.filter((d) => d.content);
 // Optional here (they win over the post's front matter): description, imageAlt.
 const POSTS = [
   {
+    content: 'freedom-for-iphone.md',
+    template: 'post-template.html',
+    output: 'freedom-for-iphone.html',
+    summary: 'Freedom for iPhone and iPad is out as a public beta on Apple TestFlight, with Swarm and IPFS nodes, .eth names and a wallet on the phone.',
+  },
+  {
     content: 'publish-from-your-browser.md',
     template: 'post-template.html',
     output: 'publish-from-your-browser.html',
